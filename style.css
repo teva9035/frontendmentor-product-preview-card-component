@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+body {
+    font-size: 14px;
+    font-family: "Montserrat", sans-serif;
+
+    min-height: 100vh;
+    background-color: hsl(30, 38%, 92%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 600px;
+    height: 444px;
+
+    display: flex;
+
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.card-img, 
+.card-body {
+    width: 50%;
+}
+
+.card-img {
+    background-image: url('./images/image-product-desktop.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.card-body {
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+.card-body .product-category {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    color: hsl(228, 12%, 48%);
+}
+
+.card-body .product-name {
+    font-size: 32px;
+    font-family: "Fraunces", serif;
+
+    color: hsl(212, 21%, 14%);
+}
+
+.card-body .product-desc {
+    color: hsl(228, 12%, 48%);
+    line-height: 1.5;
+}
+
+.card-body .product-price {
+    display: flex;
+    align-items: center;
+    gap: 25px
+}
+
+.product-price .price {
+    font-size: 32px;
+    font-family: "Fraunces", serif;
+
+    color: hsl(158, 36%, 37%);
+}
+
+.product-price .org-price {
+    
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through;
+}
+
+.card-body .add-cart-btn {
+    width: 100%;
+    padding: 15px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    
+    border: none;
+    border-radius: 8px;
+    
+    color: #fff;
+    background-color: hsl(158, 36%, 37%);
+
+    font-weight: 500;
+}
+
+
+@media (max-width: 375px) {
+
+    .card {
+        width: 350px;
+        height: auto;
+        flex-direction: column;
+    }
+
+    .card-img, 
+    .card-body {
+        width: 100%;
+    }
+
+    .card-img {
+        height: 350px;
+        background-image: url('./images/image-product-mobile.jpg');
+    } 
+}
